@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "archive_repository": "https://github.com/Ikaleio/lm-detector-collections",
+  "source_repository": "https://github.com/Ikaleio/lm-detector",
+  "source_commit": "e2d7592151c2d0002c5c942dba35400dcd950701",
+  "batches": {
+    "claude-fable-5.2-openrouter-anthropic-low-20261110": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/claude-fable-5.2-openrouter-anthropic-low-20261110.tar.zst",
+      "sha256": "474388613b62518868d2e4ae55a14b9f26edc92e6cdd1933de2f5340a8b3acda",
+      "bytes": 99973,
+      "files": 148
+    },
+    "claude-haiku-5.5-openrouter-anthropic-low-20261008": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/claude-haiku-5.5-openrouter-anthropic-low-20261008.tar.zst",
+      "sha256": "7ec413a59b5ac8d510fc8feead95fa6658c3484fb73e94e156282ee76bf4e688",
+      "bytes": 161131,
+      "files": 160
+    },
+    "claude-opus-4.7-openrouter-anthropic-20261118": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/claude-opus-4.7-openrouter-anthropic-20261118.tar.zst",
+      "sha256": "be7bbf82c7bdd22b7898ac7c58989ab3acf5e65dd1a483f2a94af6b0c5991473",
+      "bytes": 69128,
+      "files": 151
+    },
+    "claude-opus-4.8-openrouter-anthropic-20261118": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/claude-opus-4.8-openrouter-anthropic-20261118.tar.zst",
+      "sha256": "b6bc0d5992c8006b709eff74a0c958d3a5ffb00c4a9c80ff0819e258908e21c6",
+      "bytes": 70444,
+      "files": 147
+    },
+    "claude-opus-5-5-low-20260923": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/claude-opus-5-5-low-20260923.tar.zst",
+      "sha256": "b075431f539f93707fe90c20889bacbbef2228a6038d767b9fd49411c2f64ccc",
+      "bytes": 96571,
+      "files": 188
+    },
+    "claude-opus-5-openrouter-anthropic-label-preview-20261130": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/claude-opus-5-openrouter-anthropic-label-preview-20261130.tar.zst",
+      "sha256": "1a7cac8ba6adad7a1b21ae4f9001464d22c8a22e78df12d3e559bd0b3f40c50a",
+      "bytes": 361349,
+      "files": 1912
+    },
+    "claude-sonnet-5-openrouter-anthropic-20261130": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/claude-sonnet-5-openrouter-anthropic-20261130.tar.zst",
+      "sha256": "08907697ef4a4199086b0daa33cba95e0338b851883eebb49e624b947ad5af7e",
+      "bytes": 166956,
+      "files": 148
+    },
+    "claude-sonnet-5.5-openrouter-anthropic-20260929": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/claude-sonnet-5.5-openrouter-anthropic-20260929.tar.zst",
+      "sha256": "2995dcf61cd2690626c903ae8cebabd021ddebcf464f9d34fca73004a28081f2",
+      "bytes": 177847,
+      "files": 148
+    },
+    "deepseek-v3.2-novita-20260926": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/deepseek-v3.2-novita-20260926.tar.zst",
+      "sha256": "edfacc6b1cba2f3c1f0701879a089ce05e969dc52e35ef75b1f4e88044f15fbe",
+      "bytes": 530393,
+      "files": 428
+    },
+    "deepseek-v4-flash-0731-novita-20260926": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/deepseek-v4-flash-0731-novita-20260926.tar.zst",
+      "sha256": "c957ed7cd59f409174727877a5d82ccbb4ad2fc3be4ba740533372153603af69",
+      "bytes": 2534390,
+      "files": 460
+    },
+    "deepseek-v4-flash-0731-siliconflow-20260926": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/deepseek-v4-flash-0731-siliconflow-20260926.tar.zst",
+      "sha256": "e6e3cec13751a183827b7fc6e4deece89111786354cac5c20a22c14266aeefa1",
+      "bytes": 70176,
+      "files": 91
+    },
+    "deepseek-v4-flash-novita-20260926": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/deepseek-v4-flash-novita-20260926.tar.zst",
+      "sha256": "faec4467b1530789ca203889bb27cf5457b30b2a85ba70028f79930e53f7548c",
+      "bytes": 806496,
+      "files": 216
+    },
+    "deepseek-v4-pro-0813-official-20260926": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/deepseek-v4-pro-0813-official-20260926.tar.zst",
+      "sha256": "045a39695f9425512e811828a79ba407f2f3d4a2336913b823d8b09232371b47",
+      "bytes": 1475759,
+      "files": 300
+    },
+    "deepseek-v4-pro-novita-20260926": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/deepseek-v4-pro-novita-20260926.tar.zst",
+      "sha256": "36e7c98996442b9c141daf7999883840eac76100a6704aac3d01139195eb09b3",
+      "bytes": 1577364,
+      "files": 312
+    },
+    "deepseek-v4.1-flash-1017-openrouter-deepseek-low-20261017": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/deepseek-v4.1-flash-1017-openrouter-deepseek-low-20261017.tar.zst",
+      "sha256": "f80c6c482757e0df7fea74977573b65991259d6e5f54734c705c38250e43ef81",
+      "bytes": 469106,
+      "files": 148
+    },
+    "deepseek-v4.1-flash-official-20260926": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/deepseek-v4.1-flash-official-20260926.tar.zst",
+      "sha256": "96177adf5d4a4fb3e39e1017d181132ba2fa3acdd65fb771efb699ce1e139800",
+      "bytes": 697133,
+      "files": 168
+    },
+    "ergo-1.0-openrouter-amazon-bedrock-global-default-20261202": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/ergo-1.0-openrouter-amazon-bedrock-global-default-20261202.tar.zst",
+      "sha256": "b5a2a4faf77aa01c3489b0b8be0f27023c59182da9e649f3024f8c3a3ca4280c",
+      "bytes": 524996,
+      "files": 192
+    },
+    "gemini-3.5-flash-lite-openrouter-google-ai-studio-minimal-20261024": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gemini-3.5-flash-lite-openrouter-google-ai-studio-minimal-20261024.tar.zst",
+      "sha256": "7ec45bca6dcca4d3e450bf9fda057a310638d856f14d5543b985f2cf6c22a9ca",
+      "bytes": 70157,
+      "files": 148
+    },
+    "gemini-4-argon-openrouter-google-vertex-us-low-20261111": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gemini-4-argon-openrouter-google-vertex-us-low-20261111.tar.zst",
+      "sha256": "6dbed248680629e782842df5ddd8bc56193e3032aba19091dec8947073b19f07",
+      "bytes": 65968,
+      "files": 148
+    },
+    "gemini-4-carbon-openrouter-google-vertex-us-low-20261111": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gemini-4-carbon-openrouter-google-vertex-us-low-20261111.tar.zst",
+      "sha256": "96a94b2f7fa7406ba7e170b09bc26edaf15026ff1444dd847ac0b7aaef5e53d9",
+      "bytes": 63845,
+      "files": 148
+    },
+    "gemini-4-hydrogen-openrouter-google-vertex-global-low-20261113": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gemini-4-hydrogen-openrouter-google-vertex-global-low-20261113.tar.zst",
+      "sha256": "8d84f1150690a2c0fba1bacfeb6a23b839ff20418754af8706685f9783f43463",
+      "bytes": 244597,
+      "files": 148
+    },
+    "gemini-4-neon-openrouter-google-vertex-global-low-20261119": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gemini-4-neon-openrouter-google-vertex-global-low-20261119.tar.zst",
+      "sha256": "74949c66b7beb34441a77a246019d7117530e24ad10cb718701b68f72beb1e74",
+      "bytes": 240689,
+      "files": 156
+    },
+    "gemini-4-route-resample-20261119": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gemini-4-route-resample-20261119.tar.zst",
+      "sha256": "5503118d16505b1238c4239199baeeb2702faa505916b13b9163d0058986aa64",
+      "bytes": 1706370,
+      "files": 1335
+    },
+    "glm-5.3-flash-z-ai": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/glm-5.3-flash-z-ai.tar.zst",
+      "sha256": "311355c5a3b4cb52e598ca18e48ec0f8885a8020dbcd49174f8379e643c20579",
+      "bytes": 654354,
+      "files": 195
+    },
+    "glm-5.3-flashx-z-ai": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/glm-5.3-flashx-z-ai.tar.zst",
+      "sha256": "43abd515ca9a46ac781ff794a8cdc8191af8aeedacbff4b9bdd5dc2cb14699bb",
+      "bytes": 389681,
+      "files": 148
+    },
+    "glm-5.4-z-ai-coding-plan-20261123": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/glm-5.4-z-ai-coding-plan-20261123.tar.zst",
+      "sha256": "a049f75dee63f35be9902e497df9a8ad0e73a919a7367c35ef8ac404d0208393",
+      "bytes": 840792,
+      "files": 158
+    },
+    "gpt-5.4-openai-direct-20260930": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-5.4-openai-direct-20260930.tar.zst",
+      "sha256": "448de416786e5241969c7217731ab823133fba4325d3c4d1df83950007780e55",
+      "bytes": 920085,
+      "files": 160
+    },
+    "gpt-5.5-openai-direct-20260930": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-5.5-openai-direct-20260930.tar.zst",
+      "sha256": "3fe19db455ee3fd696b40585846ef6025ad826d76ad792737ca5d0e48bdabab2",
+      "bytes": 780795,
+      "files": 148
+    },
+    "gpt-5.6-luna-openai-direct-20260930": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-5.6-luna-openai-direct-20260930.tar.zst",
+      "sha256": "54cd83dc15a1b1d7d62cb68d978bc5795eafb2d72a6c3c536afd370a2e216f1d",
+      "bytes": 823807,
+      "files": 156
+    },
+    "gpt-5.6-sol-openai-direct-20260930": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-5.6-sol-openai-direct-20260930.tar.zst",
+      "sha256": "4db2f0bd0342d0744e561ad1dd373456fbb916b48a383ba7ff852f01ff4a7d54",
+      "bytes": 816395,
+      "files": 148
+    },
+    "gpt-5.6-terra-openai-direct-20260930": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-5.6-terra-openai-direct-20260930.tar.zst",
+      "sha256": "fd47b757d584294ddee921ea955035892aed54d5a762c31b8ac72c637e48791f",
+      "bytes": 872647,
+      "files": 152
+    },
+    "gpt-6-astra-openai-direct-20260930": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-6-astra-openai-direct-20260930.tar.zst",
+      "sha256": "13f997a41162ab119951ab04bcbb8c92c22be859372c9520e991cbd5bd3fb0e2",
+      "bytes": 718953,
+      "files": 163
+    },
+    "gpt-6-sol-openai-direct-20260928": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-6-sol-openai-direct-20260928.tar.zst",
+      "sha256": "8141aeb14e45445cd1eeb2c44d78684a7c9d9b0d8c88a5cabbb24bb61b86d32f",
+      "bytes": 695092,
+      "files": 148
+    },
+    "gpt-6-sol-openai-direct-cc-20260928": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-6-sol-openai-direct-cc-20260928.tar.zst",
+      "sha256": "386dd89b62bedd471fba3c5fccc206e3dcedc5d4e3754a7f799573eb7b893ea3",
+      "bytes": 5464,
+      "files": 15
+    },
+    "gpt-6.1-sol-openrouter-openai-20260930": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-6.1-sol-openrouter-openai-20260930.tar.zst",
+      "sha256": "4718d996673ccd65b1ea52a6acf3444f1ddd7cbdcda5cf21675b804581cf60ec",
+      "bytes": 168015,
+      "files": 150
+    },
+    "gpt-6.1-terra-openrouter-openai-low-20261027": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-6.1-terra-openrouter-openai-low-20261027.tar.zst",
+      "sha256": "2a8c2da57658e5662915f2e199788987d6cf98c494ed1c9e238c4a7565020f70",
+      "bytes": 176182,
+      "files": 148
+    },
+    "gpt-6.2-astra-openrouter-openai-low-20261118": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-6.2-astra-openrouter-openai-low-20261118.tar.zst",
+      "sha256": "443f0fdba29bea1deeedce432fdd891b3390ad3a5c40edd9032ea18841a52b50",
+      "bytes": 213765,
+      "files": 152
+    },
+    "gpt-6.2-sol-openrouter-openai-low-20261118": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/gpt-6.2-sol-openrouter-openai-low-20261118.tar.zst",
+      "sha256": "34c32a892fab0d26f7e78f3c57b4343699e26e9958c2826c81499adfce21848c",
+      "bytes": 215104,
+      "files": 152
+    },
+    "hy4-flash-openrouter-tencent-fp8-none-20261119": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/hy4-flash-openrouter-tencent-fp8-none-20261119.tar.zst",
+      "sha256": "b4847c7100bb4c0019184cbde8b69a8a25b41f0649856cd9f8817ee036463243",
+      "bytes": 100949,
+      "files": 160
+    },
+    "hy4-openrouter-tencent-fp4-none-20261119": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/hy4-openrouter-tencent-fp4-none-20261119.tar.zst",
+      "sha256": "a8fb912f1a11e3ff23b97e6600224435528cefe52e6d7b13fdc3dff3df3d7c32",
+      "bytes": 121679,
+      "files": 168
+    },
+    "kimi-k3-moonshotai-20260914": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/kimi-k3-moonshotai-20260914.tar.zst",
+      "sha256": "f8d1f770c53b3c0c817a1efca1693350e6259d85ff6d30468c135762f11b28c3",
+      "bytes": 232579,
+      "files": 9
+    },
+    "kimi-k3.1-pro-openrouter-moonshotai-none-20261024": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/kimi-k3.1-pro-openrouter-moonshotai-none-20261024.tar.zst",
+      "sha256": "44957a303c97f5cc71ab75ed6f299234ed31fc5cacbe887bc91a54904e9bd950",
+      "bytes": 189581,
+      "files": 216
+    },
+    "minimax-m3.1-flash-openrouter-minimax-low-20261025": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/minimax-m3.1-flash-openrouter-minimax-low-20261025.tar.zst",
+      "sha256": "5c8fa1bb93e28ed9ab62100b4fd8de59e6d7d708ecaafcf6e0b4cfb1e2e5d561",
+      "bytes": 129555,
+      "files": 156
+    },
+    "minimax-m4-openrouter-minimax-low-20261204": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/minimax-m4-openrouter-minimax-low-20261204.tar.zst",
+      "sha256": "63fd309736612fd7f081ab72263f008d8ef2b26a5cf691939de4868d54c44526",
+      "bytes": 124062,
+      "files": 148
+    },
+    "muse-ember-openrouter-meta-low-20261110": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/muse-ember-openrouter-meta-low-20261110.tar.zst",
+      "sha256": "9e2dea67052cc6f8137f187b6795537957be9df53379952d426a6be66529d776",
+      "bytes": 397499,
+      "files": 148
+    },
+    "muse-wonder-openrouter-meta-low-20261013": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/muse-wonder-openrouter-meta-low-20261013.tar.zst",
+      "sha256": "5f7b01af72d10caf582c3c9c4b5c4f48dac109d5c84409db0b8e73f3449e24f7",
+      "bytes": 349548,
+      "files": 148
+    },
+    "openpangu-2.0-flash-huaweicloud-20261103": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/openpangu-2.0-flash-huaweicloud-20261103.tar.zst",
+      "sha256": "6676bc9f6c5a0a755dbf65032c6db947b62ff064b5030b8c469c36f8f859fce8",
+      "bytes": 491437,
+      "files": 131
+    },
+    "openpangu-2.0-flash-huaweicloud-none-20261103": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/openpangu-2.0-flash-huaweicloud-none-20261103.tar.zst",
+      "sha256": "327d99a50addc95d0c3dee3684af0b5de973aa7c997e179309c6c926b1f2b741",
+      "bytes": 274335,
+      "files": 160
+    },
+    "openpangu-2.0-pro-huaweicloud-20261103": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/openpangu-2.0-pro-huaweicloud-20261103.tar.zst",
+      "sha256": "ac9ffb400b72d39e46c26ce577fcb462ce7a6d1c926150c08af7e13b75a94041",
+      "bytes": 359738,
+      "files": 119
+    },
+    "openpangu-2.0-pro-huaweicloud-none-20261103": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/openpangu-2.0-pro-huaweicloud-none-20261103.tar.zst",
+      "sha256": "f8ea321c2cab7a4544ede3502cdf651c433aff554c388f6038077f4db74ab9a3",
+      "bytes": 260717,
+      "files": 156
+    },
+    "openrouter-20260922": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/openrouter-20260922.tar.zst",
+      "sha256": "dbf4d480f7322f55a4e0768f3a90f7ce09416d45aa8fdce0b41c27fd681faf88",
+      "bytes": 4147301,
+      "files": 2675
+    },
+    "openrouter-gpt6-20260923-low": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/openrouter-gpt6-20260923-low.tar.zst",
+      "sha256": "571e8fdfedf3d56db27b55c0637ef41a1259a45b67c6a4c538bc98dc9706c12a",
+      "bytes": 504384,
+      "files": 346
+    },
+    "qwen4-max-openrouter-alibaba-minimal-20261129": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/qwen4-max-openrouter-alibaba-minimal-20261129.tar.zst",
+      "sha256": "e5dab957a5e12fe40d081d6d0ab3001834ca4b90e4171db7f308d57adc80f3e2",
+      "bytes": 219060,
+      "files": 148
+    },
+    "seed-qwen-20261003": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/seed-qwen-20261003.tar.zst",
+      "sha256": "98eb128f74d26620729e80a8e34ba74ed28af721cce450f887e94d0fe31bd435",
+      "bytes": 2612268,
+      "files": 1363
+    },
+    "step-5-openrouter-stepfun-fp8-low-20261201": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/step-5-openrouter-stepfun-fp8-low-20261201.tar.zst",
+      "sha256": "6338a1cd335d3966acbfd4043d5acf10776b3a7b8cee0bd58a07df3de648047e",
+      "bytes": 154446,
+      "files": 152
+    },
+    "step-5-preview-20260922": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/step-5-preview-20260922.tar.zst",
+      "sha256": "e54a6eea18d3f2f8fdd188ded2c02f1fcb46b5cc5752ba92ca3d0775bd89e225",
+      "bytes": 1861356,
+      "files": 223
+    },
+    "step-5-preview-20260922-low-recovery": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/step-5-preview-20260922-low-recovery.tar.zst",
+      "sha256": "c826478e942064cd4473b3208b750534efa4727bb9cb9d54e17eeff0c9c93a32",
+      "bytes": 96665,
+      "files": 16
+    },
+    "swe-2.1-devin-cli-max-20261125": {
+      "url": "https://github.com/Ikaleio/lm-detector-collections/releases/download/archive-2026-12-05/swe-2.1-devin-cli-max-20261125.tar.zst",
+      "sha256": "dc16b3636bf63df4b27cef42b6193e2ce87e877258ef25b54abf9f8d1d3b1826",
+      "bytes": 37044,
+      "files": 4
+    }
+  }
+}
